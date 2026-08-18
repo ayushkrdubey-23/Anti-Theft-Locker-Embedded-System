@@ -1,0 +1,97 @@
+========================================
+        ANTI-THEFT LOCKER SYSTEM
+========================================
+Platform    : Arduino UNO
+Simulation  : Wokwi
+Development : VS Code
+
+Initializing system...
+Keypad      : READY
+Servo       : READY
+LCD         : READY
+Green LED   : READY
+Red LED     : READY
+Buzzer      : READY
+
+ALL COMPONENTS READY
+
+----------------------------------------
+SYSTEM STATE: LOCKED
+Servo       : 0 degrees
+Green LED   : OFF
+Red LED     : OFF
+Buzzer      : OFF
+System      : READY
+----------------------------------------
+****
+ACCESS DENIED
+Failed attempt: 1
+****
+ACCESS DENIED
+Failed attempt: 2
+
+
+INPUT ERROR
+NO PASSWORD
+ENTER FIRST
+***
+ACCESS DENIED
+Failed attempt: 3
+
+========================================
+          SECURITY LOCKOUT
+========================================
+SYSTEM STATE: LOCKOUT
+Reason      : 3 failed attempts
+Servo       : 0 degrees
+Green LED   : OFF
+Red LED     : ON
+Buzzer      : ON
+Duration    : 10 seconds
+========================================
+
+Security lockout completed.
+Returning to normal operation.
+
+----------------------------------------
+SYSTEM STATE: LOCKED
+Servo       : 0 degrees
+Green LED   : OFF
+Red LED     : OFF
+Buzzer      : OFF
+System      : READY
+----------------------------------------
+
+Password cleared.
+*
+Password cleared.
+****
+ACCESS GRANTED
+Authentication successful.
+
+----------------------------------------
+SYSTEM STATE: UNLOCKED
+Servo       : 90 degrees
+Green LED   : ON
+Red LED     : OFF
+Buzzer      : OFF
+Auto-lock   : 5 seconds
+----------------------------------------
+
+5-second unlock period completed.
+Automatic locking activated.
+
+----------------------------------------
+SYSTEM STATE: LOCKED
+Servo       : 0 degrees
+Green LED   : OFF
+Red LED     : OFF
+Buzzer      : OFF
+System      : READY
+----------------------------------------
+****
+ACCESS DENIED
+Failed attempt: 1
+***
+ACCESS DENIED
+Failed attempt: 2

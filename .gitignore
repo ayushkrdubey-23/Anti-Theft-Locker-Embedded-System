@@ -1,0 +1,25 @@
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Arduino build files
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+
+# Temporary files
+*.tmp
+*.log
+
+# Python cache, if used during documentation/testing
+__pycache__/
+*.pyc
+
+# Backup files
+*.bak
+*~
